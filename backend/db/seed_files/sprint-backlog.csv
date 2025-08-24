@@ -1,0 +1,4 @@
+Key,Title,Assignee,Status,Priority,SP,Due
+SP-101,JWT auth & refresh,Diego Dev,In Progress,High,5,2025-08-29
+SP-102,Board filters,Priya Manager,To Do,Medium,3,2025-09-03
+SP-103,ActionCable chat,Mason Member,Done,Low,2,2025-08-22

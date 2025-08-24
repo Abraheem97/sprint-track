@@ -1,0 +1,44 @@
+{
+  "service": "sprinttrack-api",
+  "version": "1.0",
+  "endpoints": [
+    {
+      "method": "POST",
+      "path": "/auth/login",
+      "req": {
+        "email": "",
+        "password": ""
+      },
+      "res": {
+        "token": "jwt"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/boards/:id",
+      "res": {
+        "id": 1,
+        "title": "...",
+        "lists": [
+          {
+            "id": 1,
+            "title": "To Do"
+          }
+        ]
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/cards/:id/attachments",
+      "req": {
+        "files[]": "binary"
+      },
+      "res": [
+        {
+          "id": 1,
+          "url": "..."
+        }
+      ]
+    }
+  ]
+}
